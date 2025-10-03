@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+}
+
+.title {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.instruction {
+  font-size: clamp(1rem, 4vw, 1.3rem);
+  color: #222;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+
+#trickyBtn {
+  padding: 15px 25px;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  border: none;
+  border-radius: 10px;
+  background: #ff4e88;
+  color: white;
+  cursor: pointer;
+}
+
+.poema {
+  font-size: clamp(1.1rem, 4vw, 1.4rem);
+  line-height: 1.6;
+  color: #222;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.romanticBtn {
+  padding: 15px 30px;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #ff4e88, #ff9a9e);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background 0.4s ease;
+}
+
+.romanticBtn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #ff2d75, #ff758c);
+}
+
+#finalText {
+  font-size: clamp(1rem, 4vw, 1.4rem);
+  font-weight: bold;
+  color: transparent;
+  transition: color 1s ease;
+  line-height: 1.6;
+  padding: 0 10px;
+}
+
+/* Área do jogo */
+.game-area {
+  position: relative;
+  height: 70vh;
+}
